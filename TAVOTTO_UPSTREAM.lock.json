@@ -1,0 +1,30 @@
+{
+  "repository": "https://github.com/Tavotto/Tavotto.git",
+  "commit": "dbaa3fb1857ea8c956fdb48f8916244c53155d3d",
+  "version_at_commit": "0.21.3",
+  "license": "AGPL-3.0-only",
+  "license_file_git_blob": "be3f7b28e564e7dd05eaf59d64adba1a4065ac0e",
+  "dependency_lock_git_blob": "75e91d02adacd35cb6eab4abaaf586a0178ee4e6",
+  "runtime_lock_git_blob": "d74f4ee172fd3836caf38edd8b34385f7f412390",
+  "font_allowlist_git_blob": "97a71738bb03861fdaec048d4786e69d0982c0b7",
+  "engine_git_blobs": {
+    "atomicio.py": "c412c457a6f329e9abbb95c495d910079f99ce36",
+    "bridgeboot.py": "46865bfa97e0eb98476e7960385a7702f08779d1",
+    "doclock.py": "4de5c46aac85c8840f192dc8fdfad544f384ae9c",
+    "documentformat.py": "0c705b0248313c9e811909fac66eea1bf3a6b215",
+    "exportjob.py": "04c9d6225a9dc6808ed5032ab4e03bb17bdc2b51",
+    "figcapture.py": "27e63d2326175bc2b56589a4c226cf534ecb38f5",
+    "figsession.py": "00063adf4be6add76e7ae208ca7622ce7240e2c1",
+    "layoutsession.py": "8afdbbf0f95717076c6caf8e7298c7e818f6484b",
+    "manifest.py": "6bda8d31fe354acb616b5d3af2d3483b2b36b03c",
+    "overrides.py": "995a20ee8d27ce78a251a172a0547b91e92c5777",
+    "patchspec.py": "787144e3772a30752ccb1b0cb814eaa8d9a4094f",
+    "pool.py": "16f091b595795203606d1321e5c4b53a3b3b626e",
+    "preflight.py": "4ae1475dbf27786291d5afeb23e58dc2dd773629",
+    "versionstore.py": "c34104c09d85f17de6ce893e51d6754ae076d276",
+    "worker.py": "33e1dba4c4211c260f6025c85d810016501bed53"
+  },
+  "source_of_record": "Pinned Tavotto GitHub source tree. The upstream AGPL source is used unmodified.",
+  "tree": "875640d5e981f83f37af4fd33e36cd5850210e00",
+  "notices_file_git_blob": "1c98c891ffbbfc34126418b66492afeff2cfefb6"
+}

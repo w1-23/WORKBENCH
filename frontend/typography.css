@@ -1,0 +1,3 @@
+/* SPDX-License-Identifier: AGPL-3.0-only */
+/* Load upstream theme and utilities. Workbench keeps its own shell stylesheet. */
+@import './src/index.css';

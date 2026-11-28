@@ -1,0 +1,9 @@
+.workbench-dev/
+.venv/
+__pycache__/
+.pytest_cache/
+*.sqlite*
+*.sif
+.env*
+.runtime/
+wb/web/static/tavotto-editor/
